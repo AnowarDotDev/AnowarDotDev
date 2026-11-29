@@ -108,8 +108,8 @@ What's inside:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/summary-dark.svg?v=20261128">
-  <img alt="10,668 Commits, 10,915 Contributions, 181 Pull requests, 33 Issues, 27 Longest streak" src="assets/summary-light.svg?v=20261128">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/summary-dark.svg?v=20261129">
+  <img alt="10,669 Commits, 10,916 Contributions, 181 Pull requests, 33 Issues, 27 Longest streak" src="assets/summary-light.svg?v=20261129">
 </picture>
 
 </div>
@@ -117,8 +117,8 @@ What's inside:
 **Contributions per year** — public and private combined, since 2021
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=20261128">
-  <img alt="Contributions per year, 2021–2026: 2026 2,864, 2025 4,105, 2024 1,328, 2023 1,588, 2022 1,010, 2021 20" src="assets/contributions-light.svg?v=20261128">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=20261129">
+  <img alt="Contributions per year, 2021–2026: 2026 2,865, 2025 4,105, 2024 1,328, 2023 1,588, 2022 1,010, 2021 20" src="assets/contributions-light.svg?v=20261129">
 </picture>
 
 <details>
@@ -126,7 +126,7 @@ What's inside:
 
 | Year | Contributions |
 | --- | --- |
-| 2026 | 2,864 |
+| 2026 | 2,865 |
 | 2025 | 4,105 |
 | 2024 | 1,328 |
 | 2023 | 1,588 |
@@ -166,7 +166,7 @@ What's inside:
 
 <!-- META:START -->
 
-<div align="center"><sub>3 followers · generated 2026-11-28 by <a href="scripts/build-stats.mjs">build-stats.mjs</a></sub></div>
+<div align="center"><sub>3 followers · generated 2026-11-29 by <a href="scripts/build-stats.mjs">build-stats.mjs</a></sub></div>
 
 <!-- META:END -->
 
