@@ -108,8 +108,8 @@ What's inside:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/summary-dark.svg?v=20261209">
-  <img alt="10,795 Commits, 11,042 Contributions, 181 Pull requests, 33 Issues, 27 Longest streak" src="assets/summary-light.svg?v=20261209">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/summary-dark.svg?v=20261210">
+  <img alt="10,795 Commits, 11,042 Contributions, 181 Pull requests, 33 Issues, 27 Longest streak" src="assets/summary-light.svg?v=20261210">
 </picture>
 
 </div>
@@ -117,8 +117,8 @@ What's inside:
 **Contributions per year** — public and private combined, since 2021
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=20261209">
-  <img alt="Contributions per year, 2021–2026: 2026 2,991, 2025 4,105, 2024 1,328, 2023 1,588, 2022 1,010, 2021 20" src="assets/contributions-light.svg?v=20261209">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=20261210">
+  <img alt="Contributions per year, 2021–2026: 2026 2,991, 2025 4,105, 2024 1,328, 2023 1,588, 2022 1,010, 2021 20" src="assets/contributions-light.svg?v=20261210">
 </picture>
 
 <details>
@@ -166,7 +166,7 @@ What's inside:
 
 <!-- META:START -->
 
-<div align="center"><sub>3 followers · generated 2026-12-09 by <a href="scripts/build-stats.mjs">build-stats.mjs</a></sub></div>
+<div align="center"><sub>3 followers · generated 2026-12-10 by <a href="scripts/build-stats.mjs">build-stats.mjs</a></sub></div>
 
 <!-- META:END -->
 
